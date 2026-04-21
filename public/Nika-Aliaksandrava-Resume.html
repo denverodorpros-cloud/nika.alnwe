@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nika Aliaksandrava Resume</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: #dbe3ef;
+        --panel: #f8fbff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 48px 24px;
+        background: #eef3f9;
+        color: var(--ink);
+        font-family: Inter, Arial, sans-serif;
+      }
+
+      .page {
+        max-width: 880px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 32px;
+        padding: 48px;
+        box-shadow: 0 24px 80px rgba(15, 23, 42, 0.12);
+      }
+
+      .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 0.24em;
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      h1 {
+        margin: 16px 0 8px;
+        font-size: 44px;
+        line-height: 1;
+      }
+
+      h2 {
+        margin: 32px 0 16px;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.24em;
+        color: var(--muted);
+      }
+
+      p,
+      li {
+        font-size: 15px;
+        line-height: 1.75;
+        color: var(--muted);
+      }
+
+      .meta,
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .chip,
+      .card {
+        border: 1px solid var(--line);
+        background: var(--panel);
+        border-radius: 20px;
+      }
+
+      .chip {
+        padding: 10px 14px;
+        font-size: 14px;
+        color: var(--ink);
+      }
+
+      .grid {
+        display: grid;
+        gap: 16px;
+      }
+
+      .skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      ul {
+        margin: 12px 0 0;
+        padding-left: 20px;
+      }
+
+      @media print {
+        body {
+          background: white;
+          padding: 0;
+        }
+
+        .page {
+          box-shadow: none;
+          border-radius: 0;
+          max-width: none;
+          padding: 24px 0;
+        }
+      }
+
+      @media (max-width: 720px) {
+        body {
+          padding: 16px;
+        }
+
+        .page {
+          padding: 28px;
+        }
+
+        h1 {
+          font-size: 34px;
+        }
+
+        .skills {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <div class="eyebrow">Senior Software Test Engineer</div>
+      <h1>Nika Aliaksandrava</h1>
+      <p>Delivering reliable software through automation, API validation, and scalable QA systems.</p>
+      <div class="meta">
+        <span>veranika.nika.qa@example.com</span>
+        <span>+1 (000) 000-0000</span>
+        <span>linkedin.com/in/nika-aliaksandrava</span>
+      </div>
+
+      <h2>Highlights</h2>
+      <div class="chips">
+        <div class="chip">15+ Years Experience</div>
+        <div class="chip">Automation Expert</div>
+        <div class="chip">Mobile + API Testing</div>
+        <div class="chip">CI/CD Integration</div>
+      </div>
+
+      <h2>Experience</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>Allegion PLC</strong>
+          <p>Built mobile automation frameworks, strengthened API validation, and integrated test evidence into CI/CD flows to increase release confidence.</p>
+          <ul>
+            <li>60% faster regression cycles</li>
+            <li>More stable monthly releases</li>
+            <li>Earlier defect detection across integrated systems</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Enterprise Product Teams</strong>
+          <p>Introduced scalable automation patterns, reusable test assets, and structured defect triage to speed engineering feedback loops.</p>
+          <ul>
+            <li>Reduced execution overhead for repeated releases</li>
+            <li>Improved transparency between QA, developers, and stakeholders</li>
+            <li>Raised automation maturity across teams</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Skills</h2>
+      <div class="grid skills">
+        <div class="card"><strong>Automation</strong><p>Appium, Selenium, SpecFlow, C#, Framework Design</p></div>
+        <div class="card"><strong>API Testing</strong><p>REST, Postman, Contract Validation, SQL Assertions, Auth Flows</p></div>
+        <div class="card"><strong>Mobile Testing</strong><p>iOS, Android, Device Labs, Bluetooth Flows, Release Validation</p></div>
+        <div class="card"><strong>Tools</strong><p>Azure DevOps, Jenkins, Git, TestRail, CI Evidence</p></div>
+      </div>
+    </main>
+  </body>
+</html>
